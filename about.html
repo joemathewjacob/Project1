@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Hello, World!</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="brand">Hello<span class="accent">World</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="about-title">
+      <div class="badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span>About</span>
+      </div>
+
+      <h1 id="about-title" class="title title-md">
+        Simple by <span class="accent">Design</span>
+      </h1>
+
+      <p class="subtitle">
+        HelloWorld is a lightweight multi-page starter built to show how clean HTML5 and modern CSS can create fast, expressive websites without frameworks.
+      </p>
+
+      <div class="actions">
+        <a href="contact.html" class="btn btn-primary">Contact Us</a>
+        <a href="index.html" class="btn btn-secondary">Back to Home</a>
+      </div>
+    </section>
+
+    <section class="details-grid" aria-label="Core principles">
+      <article class="detail-item">
+        <h2>Clean Semantics</h2>
+        <p>Structured landmarks and headings make every page clear for browsers, screen readers, and developers.</p>
+      </article>
+      <article class="detail-item">
+        <h2>Shared Stylesheet</h2>
+        <p>One central CSS file powers the layout, palette, typography, and glassmorphic surfaces across all pages.</p>
+      </article>
+      <article class="detail-item">
+        <h2>Accessible Motion</h2>
+        <p>Subtle transitions enhance interaction while respecting reduced-motion preferences automatically.</p>
+      </article>
+    </section>
+
+    <section class="card card-left" aria-labelledby="story-title">
+      <h2 id="story-title" class="section-heading">Why Pure HTML &amp; CSS?</h2>
+      <p class="body-text">
+        Starting with the fundamentals keeps websites fast, portable, and easy to maintain. Every page here loads instantaneously from disk or any static web server, with zero build steps or external dependencies.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with HTML &amp; CSS</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+</body>
+</html>
